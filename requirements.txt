@@ -1,0 +1,2 @@
+# Detected by Streamlit Community Cloud. Full local setup uses requirements-lock.txt.
+-r requirements-demo.txt
